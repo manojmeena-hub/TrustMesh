@@ -1,0 +1,1 @@
+{"routes":[{"path":"/","title":"Dashboard"},{"path":"/marketplace","title":"Agent Marketplace"},{"path":"/playground","title":"Task Playground"},{"path":"/hackathon","title":"Hackathon Lab"},{"path":"/trust","title":"Trust Passport"},{"path":"/security","title":"Security Center"},{"path":"/activity","title":"Activity Logs"},{"path":"/docs","title":"API Documentation"}]}
